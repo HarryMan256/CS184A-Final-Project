@@ -1,0 +1,36 @@
+# Downloaded datasets and preprocessing caches
+/data/
+/prepared/
+/public_test/
+
+# Upstream code downloaded during setup
+/vendor/
+
+# Generated results, model checkpoints, and archives
+/results/
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.log
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.runtime/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter temporary files (keep source notebooks tracked)
+.ipynb_checkpoints/
+
+# Local credentials and OS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini
